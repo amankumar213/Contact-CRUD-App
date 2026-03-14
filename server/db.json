@@ -1,0 +1,32 @@
+{
+  "persons": [
+    {
+      "id": "b3c4",
+      "name": "Raghav",
+      "email": "raghav@gmail.com",
+      "mobile": "1234567890",
+      "course": "HTML"
+    },
+    {
+      "id": "1f08",
+      "name": "Anshika",
+      "email": "aman124@gmail.com",
+      "mobile": "0000000000",
+      "course": "HTML-CSS"
+    },
+    {
+      "id": "9853",
+      "name": "Radhe",
+      "email": "radhe@gmail.com",
+      "mobile": "5469873152",
+      "course": "Git"
+    },
+    {
+      "id": "589f",
+      "name": "Aman",
+      "email": "aman@gmail.com",
+      "mobile": "8423928701",
+      "course": "Linkdin"
+    }
+  ]
+}
